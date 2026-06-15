@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Joseph Fuller</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="statusbar">
+  <div class="statusbar-inner">
+    <span><span class="dot"></span>node: joseph-fuller.com</span>
+    <span id="statusTime" class="mono">--:--:-- CT</span>
+    <span>page: projects</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="logo">joseph<span>.</span>fuller</div>
+  <nav class="site">
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/about.html">About</a></li>
+      <li><a href="/projects.html">Projects</a></li>
+      <li><a href="/blog/">Writing</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="tight">
+    <div class="eyebrow" style="font-family: var(--mono); font-size: 13px; color: var(--amber); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 18px;">projects</div>
+    <h1 style="max-width: 100%; font-size: clamp(2rem, 5vw, 3rem);">Things I've built</h1>
+    <p class="lede" style="max-width: 64ch;">
+      A mix of production platforms, infrastructure strategy, and the prototypes that led to
+      both.
+    </p>
+  </section>
+
+  <section>
+    <div class="card" style="padding: 32px;">
+      <div class="meta">patent-pending · in production · 2023 — present</div>
+      <h3 style="font-size: 1.4rem; margin-bottom: 12px;">ATLAS</h3>
+      <p style="max-width: 70ch;">
+        ATLAS is a sports analytics platform for NCAA Division I athletics that turns game
+        footage into structured, queryable insight. It combines a distributed computer-vision
+        perception pipeline (YOLO and SAM-based player and ball tracking) with a multi-LLM
+        router and a retrieval layer, so coaching staff can ask natural-language questions
+        about games and get grounded answers.
+      </p>
+      <p style="max-width: 70ch;">
+        The platform runs on a dedicated two-machine Mac compute stack connected over
+        Thunderbolt 5, with two NVIDIA DGX Spark nodes available for GPU inference. ATLAS V5.0
+        is in active production deployment, backed by AWS funding and development support
+        &mdash; a path that started with a single-sport Tkinter prototype and grew into a
+        multi-sport, externally backed product.
+      </p>
+      <div class="tags">
+        <span class="pill">FastAPI</span>
+        <span class="pill">React</span>
+        <span class="pill">YOLO / SAM 3.1</span>
+        <span class="pill">Multi-LLM routing</span>
+        <span class="pill">ChromaDB / RAG</span>
+        <span class="pill">MCP servers</span>
+        <span class="pill">DGX Spark</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <span class="tag">[ infrastructure ]</span>
+      <h2>HPC strategy &amp; planning</h2>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3>GPU refresh &amp; capacity plan</h3>
+        <div class="meta">2025 — 2026</div>
+        <p>
+          A staggered hardware refresh strategy that retains existing A100 GPUs while
+          introducing next-generation B300 capacity &mdash; balancing continuity for current
+          workloads with headroom for what's coming.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Resource-sharing partnerships</h3>
+        <div class="meta">2025 — 2026</div>
+        <p>
+          Developed a shared-resource strategy with TACC, Texas A&amp;M, and Texas Tech as part
+          of a broader pivot away from an unapproved on-site modular data center, toward a
+          more flexible, multi-institution model.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Academic HPC lab</h3>
+        <div class="meta">2025 — 2026</div>
+        <p>
+          Planned infrastructure renovations to enable a dedicated academic high-performance
+          computing lab &mdash; giving students and researchers hands-on access to compute
+          resources on campus.
+        </p>
+      </div>
+      <div class="card">
+        <h3>First dedicated HPC role</h3>
+        <div class="meta">2025</div>
+        <p>
+          Created and staffed the university's first dedicated HPC position &mdash; defining
+          the role, securing Vice President for Research funding, and running the hiring
+          process end to end.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <span class="tag">[ people ]</span>
+      <h2>Talent programs</h2>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3>IT intern program</h3>
+        <div class="meta">ongoing</div>
+        <p>
+          Built an IT intern program from the ground up, now wrapping a cycle with a final
+          presentation to university leadership &mdash; framed explicitly as a model other
+          units can adopt and scale.
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>© 2026 Joseph Fuller</div>
+    <div>
+      <a href="/contact.html">Contact</a> &middot;
+      <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

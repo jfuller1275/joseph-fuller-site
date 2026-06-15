@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Joseph Fuller</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="statusbar">
+  <div class="statusbar-inner">
+    <span><span class="dot"></span>node: joseph-fuller.com</span>
+    <span id="statusTime" class="mono">--:--:-- CT</span>
+    <span>page: contact</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="logo">joseph<span>.</span>fuller</div>
+  <nav class="site">
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/about.html">About</a></li>
+      <li><a href="/projects.html">Projects</a></li>
+      <li><a href="/blog/">Writing</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="tight">
+    <div class="eyebrow" style="font-family: var(--mono); font-size: 13px; color: var(--amber); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 18px;">contact</div>
+    <h1 style="max-width: 100%; font-size: clamp(2rem, 5vw, 3rem);">Get in touch</h1>
+    <p class="lede" style="max-width: 64ch;">
+      For speaking, collaboration, or general inquiries &mdash; reach out directly or send a
+      message below.
+    </p>
+  </section>
+
+  <section class="contact-grid">
+    <div>
+      <div class="card" style="margin-bottom: 20px;">
+        <h3>Email</h3>
+        <p><a href="mailto:joseph@joseph-fuller.com">joseph@joseph-fuller.com</a></p>
+      </div>
+      <div class="card">
+        <h3>Elsewhere</h3>
+        <p>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn →</a><br>
+          <a href="https://github.com" target="_blank" rel="noopener">GitHub →</a>
+        </p>
+      </div>
+    </div>
+
+    <form>
+      <div class="field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+      </div>
+      <button type="submit" class="btn primary">Send message</button>
+      <p class="text-faint mono" style="font-size: 12px; margin-top: 14px;">
+        Note: this form needs to be wired to an email service (e.g. Formspree) before it will send.
+      </p>
+    </form>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>© 2026 Joseph Fuller</div>
+    <div>
+      <a href="/contact.html">Contact</a> &middot;
+      <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>
